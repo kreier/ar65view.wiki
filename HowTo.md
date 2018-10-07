@@ -1,4 +1,4 @@
-How to use ar65view?
+## How to use ar65view?
 
 Start the Java application on your computer. Download the SampleData.zip and unzip it. In it you find 3 different types of files for a variety of materials (MdTe, CdHgTe, V2O5, Gold, ...). Select the extracted folder - and the app will show all files in the left list!
 
